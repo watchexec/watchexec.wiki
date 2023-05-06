@@ -1,1 +1,1 @@
-Welcome to the watchexec wiki!
+You're probably looking for [[Internals]]
